@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JECRC Hostel Exchange — Anonymous Campus Marketplace</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Header: Active Users Box pinned at TOP LEFT CORNER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <div class="active-users-box" id="activeUsersBox" title="Verified hostel students who joined">
+          <span class="live-dot"></span>
+          <span id="activeUsersText">-- active users</span>
+        </div>
+
+        <a href="index.html" class="brand">
+          <span class="brand-mark">JE</span>
+          <span>
+            JECRC Hostel Exchange
+            <span class="brand-sub">Verified @jecrcu.edu.in · 100% Anonymous</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="header-actions" aria-label="Main actions">
+        <button type="button" class="btn btn-primary" id="postItemBtn">+ Post Item</button>
+        <button type="button" class="btn hidden" id="myChatsBtn">
+          My Chats
+          <span class="unread-badge hidden" id="unreadBadge">0</span>
+        </button>
+        <span class="hostel-pill hidden" id="myHostelBadge"></span>
+        <button type="button" class="btn btn-ghost hidden" id="logoutBtn">Logout</button>
+        <a href="login.html" class="btn" id="loginNavBtn">Login / Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="modeBanner" class="mode-banner hidden">
+    <strong>Local Preview Mode:</strong> Viewing sample data in your browser. Start <code>python backend/server.py</code> to use the real SQLite database and live <code>@jecrcu.edu.in</code> email OTP.
+  </div>
+
+  <!-- Main Home Page Content -->
+  <main class="page-container">
+    <section class="intro-bar">
+      <div class="intro-copy">
+        <h1>Hostel Exchange Board</h1>
+        <p>Click any product box below to open a private, anonymous chat to negotiate price or a campus meeting spot.</p>
+      </div>
+
+      <div class="filter-controls">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search items or hostel..."
+          aria-label="Search products"
+        />
+        <div class="hostel-filters" id="hostelFilters" role="group" aria-label="Filter by hostel">
+          <button type="button" class="filter-chip active" data-hostel="">All Hostels</button>
+          <button type="button" class="filter-chip" data-hostel="BH-1">BH-1</button>
+          <button type="button" class="filter-chip" data-hostel="BH-2">BH-2</button>
+          <button type="button" class="filter-chip" data-hostel="BH-3">BH-3</button>
+          <button type="button" class="filter-chip" data-hostel="GIRLS HOSTEL">GIRLS HOSTEL</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Row Product Exchange Feed (Rendered by js/app.js) -->
+    <section class="feed-rows" id="feedRows" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    JECRC University Hostel Exchange · Exclusively for verified <strong>@jecrcu.edu.in</strong> students · BH-1, BH-2, BH-3 &amp; GIRLS HOSTEL · Meet safely in common hostel lobbies or campus daylight areas.
+  </footer>
+
+  <!-- ======================================================================
+       MODAL 1: Private, Safe, Anonymous Chat Window
+       ====================================================================== -->
+  <div class="modal-backdrop hidden" id="chatModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="chatModalTitle">
+    <div class="modal-card chat-modal">
+      <div class="modal-header">
+        <div>
+          <h3 id="chatModalTitle">Private Chat</h3>
+          <span id="chatModalSubtitle" style="font-size:12px; color:var(--ink-subtle);">100% anonymous · end-to-end private thread</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:6px;">
+          <button type="button" class="btn btn-sm btn-ghost" id="chatReportBtn" title="Report issue">Report</button>
+          <button type="button" class="modal-close" id="closeChatModal" aria-label="Close chat">&times;</button>
+        </div>
+      </div>
+
+      <div class="chat-product-strip">
+        <img id="chatProductImg" src="" alt="Product thumbnail" />
+        <div class="chat-product-info">
+          <div class="chat-product-title" id="chatProductTitle"></div>
+          <div class="chat-product-price" id="chatProductPrice"></div>
+        </div>
+      </div>
+
+      <div class="safety-note">
+        <strong>Private &amp; Safe:</strong> Only you and this hostel student can read these messages. Never share passwords or OTPs. Meet in a common hostel lobby or campus daylight area.
+      </div>
+
+      <div class="chat-messages" id="chatMessages"></div>
+
+      <div class="quick-replies" id="quickReplies">
+        <button type="button" class="quick-chip" data-text="Hi! Is this item still available?">Still available?</button>
+        <button type="button" class="quick-chip" data-text="Can we negotiate the price a little?">Negotiate price</button>
+        <button type="button" class="quick-chip" data-text="Where on campus can we meet to exchange?">Meeting spot?</button>
+      </div>
+
+      <form class="chat-composer" id="chatForm">
+        <input
+          type="text"
+          id="chatInput"
+          placeholder="Message anonymously about price or meeting place..."
+          maxlength="1000"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn btn-primary" id="chatSendBtn">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 2: Own Listing Actions (when seller clicks their own card)
+       ====================================================================== -->
+  <div class="modal-backdrop hidden" id="myListingBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:440px;">
+      <div class="modal-header">
+        <h3>Your Listing</h3>
+        <button type="button" class="modal-close" id="closeMyListingModal" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="chat-product-strip" style="padding:0 0 14px; border:none;">
+          <img id="myListingImg" src="" alt="Your product" style="width:64px; height:64px;" />
+          <div>
+            <div class="chat-product-title" id="myListingTitle" style="white-space:normal;"></div>
+            <div class="chat-product-price" id="myListingPrice"></div>
+          </div>
+        </div>
+        <p id="myListingDesc" style="margin:0 0 16px; font-size:13.5px; color:var(--ink-muted);"></p>
+        <div style="display:flex; flex-direction:column; gap:8px;">
+          <button type="button" class="btn btn-primary" id="myListingOpenChatsBtn">Open My Chats for Replies</button>
+          <button type="button" class="btn" id="myListingToggleSoldBtn">Mark as Sold</button>
+          <button type="button" class="btn btn-danger" id="myListingDeleteBtn">Delete Listing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 3: Post New Item (Anonymous)
+       ====================================================================== -->
+  <div class="modal-backdrop hidden" id="postModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="postModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="postModalTitle">Post an Item Anonymously</h3>
+        <button type="button" class="modal-close" id="closePostModal" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="postAlert" class="alert alert-error hidden"></div>
+        <form id="postForm">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="postCategory">Category (Row)</label>
+              <select id="postCategory" class="form-control" required>
+                <option value="tools">Tools</option>
+                <option value="food">Food</option>
+                <option value="clothes">Clothes</option>
+                <option value="books">Books</option>
+                <option value="skincare">Unused Cosmetics &amp; Skincare</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="postExchangeType">Exchange Type</label>
+              <select id="postExchangeType" class="form-control" required>
+                <option value="sell">Sell</option>
+                <option value="swap">Swap / Exchange</option>
+                <option value="free">Free</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="postTitle">Product Title</label>
+            <input type="text" id="postTitle" class="form-control" placeholder="e.g., Unused Sunscreen SPF 50 / Study Lamp" maxlength="90" required />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="postPrice">Price (₹)</label>
+              <input type="number" id="postPrice" class="form-control" min="0" step="1" value="200" required />
+            </div>
+            <div class="form-group">
+              <label for="postCondition">Condition</label>
+              <select id="postCondition" class="form-control">
+                <option value="Unused / Sealed">Unused / Sealed</option>
+                <option value="Like New">Like New</option>
+                <option value="Good" selected>Good</option>
+                <option value="Used">Used</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="postDescription">Short Details (Optional)</label>
+            <textarea id="postDescription" class="form-control" rows="2" maxlength="320" placeholder="Expiry date, size, or pickup preference (never write phone number or email)"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="postPhoto">Product Photo (Optional)</label>
+            <input type="file" id="postPhoto" class="form-control" accept="image/png, image/jpeg, image/webp" />
+            <p class="form-hint">If skipped, a neat category picture will be shown automatically.</p>
+            <img id="postPhotoPreview" class="photo-preview hidden" alt="Upload preview" />
+          </div>
+
+          <div class="form-group hidden" id="skincareConfirmGroup">
+            <label class="checkbox-row">
+              <input type="checkbox" id="skincareConfirm" />
+              <span>I confirm this cosmetic / skincare product is <strong>completely unused and sealed</strong>.</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="postSubmitBtn">Publish Anonymously</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 4: Login Required Prompt (when logged-out user clicks product/post)
+       ====================================================================== -->
+  <div class="modal-backdrop hidden" id="loginPromptBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:420px;">
+      <div class="modal-header">
+        <h3>Verify with College Email</h3>
+        <button type="button" class="modal-close" id="closeLoginPrompt" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" style="text-align:center;">
+        <p style="margin:0 0 18px; color:var(--ink-muted); font-size:14px;">
+          To keep every chat private and safe, please log in or sign up using your <strong>@jecrcu.edu.in</strong> email and hostel profile.
+        </p>
+        <div style="display:flex; flex-direction:column; gap:8px;">
+          <a href="login.html" class="btn btn-primary btn-full">Log In with @jecrcu.edu.in</a>
+          <a href="login.html?tab=signup" class="btn btn-full">Create New Account (OTP Verify)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       SIDE DRAWER: My Private Chats Inbox
+       ====================================================================== -->
+  <div class="drawer-backdrop hidden" id="chatsDrawerBackdrop" role="dialog" aria-modal="true">
+    <div class="drawer-panel">
+      <div class="modal-header">
+        <h3>My Private Chats</h3>
+        <button type="button" class="modal-close" id="closeChatsDrawer" aria-label="Close chats">&times;</button>
+      </div>
+      <div id="chatsListContainer" style="overflow-y:auto; flex:1;"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
+
