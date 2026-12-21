@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f7f7"/>
+      <stop offset="100%" stop-color="#dceaea"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="238" rx="92" ry="12" fill="#184745" opacity="0.1"/>
+  <rect x="126" y="128" width="148" height="104" rx="26" fill="#ffffff" stroke="#d1e0df" stroke-width="2"/>
+  <rect x="132" y="96" width="136" height="38" rx="14" fill="#82bab4"/>
+  <rect x="148" y="156" width="104" height="52" rx="8" fill="#eaf4f3"/>
+  <text x="200" y="179" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#145c54">CERAMIDE</text>
+  <text x="200" y="196" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" fill="#3a756f">MOISTURIZER</text>
+  <rect x="242" y="54" width="66" height="22" rx="11" fill="#145c54"/>
+  <text x="275" y="68" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700" fill="#fff">UNUSED</text>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#3f5d5b" letter-spacing="1.2">BARRIER MOISTURIZER</text>
+</svg>
+
