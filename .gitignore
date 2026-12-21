@@ -1,0 +1,7 @@
+backend/.env
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+__pycache__/
+*.py[cod]
+
