@@ -51,20 +51,15 @@ It runs in **Local Preview Mode** (using your browser's `localStorage`) so you c
 
 Because `backend/server.py` uses **only Python's built-in libraries**, you don't need `pip install` or `npm install`.
 
-1. **Install Python 3** (if not already installed) from [python.org](https://www.python.org/downloads/).
-2. **Start the server** inside this project folder:
-   ```powershell
-   python backend/server.py
-   ```
-3. Open **`http://localhost:8000`** in your browser.
+1. **Install Python 3.10 or newer** from [python.org](https://www.python.org/downloads/). During setup, enable **Add python.exe to PATH**, then restart Antigravity. Its “No base python found” message means Python is missing or not available to the IDE.
+2. Double-click **`start_backend.bat`** in this project folder. It checks for a working Python install and starts the backend. You can also run `py -3 backend/server.py` in the project terminal.
+3. Open **`http://localhost:8000`**. Use this address for the real backend; the Antigravity Live Server address on port 5500 only serves the static files.
    - The database file `backend/hostel_exchange.db` is created automatically on first run.
-4. **Enable real OTP emails to `@jecrcu.edu.in`:**
-   - Copy `backend/.env.example` to `backend/.env`.
-   - Fill in `SMTP_USER` and `SMTP_PASS` (for Gmail, create a 16-character App Password under Google Account → Security → App Passwords).
-   - Restart `python backend/server.py`. Now every OTP goes straight to the student's real `@jecrcu.edu.in` inbox (and is never shown in the browser or API response).
-5. **Before launching to real students:**
-   - Set `SEED_SAMPLE_DATA=false` in `backend/.env` and delete `backend/hostel_exchange.db` so only real student accounts and listings appear.
-   - Host behind HTTPS and set `COOKIE_SECURE=true` in `backend/.env`.
+   - To enable real OTP delivery, copy `backend/.env.example` to `backend/.env`, fill in the SMTP settings, and restart the server.
+
+**Public Netlify site:** Netlify currently serves the static preview only. It cannot run this SQLite Python server, and each visitor’s preview data stays in their own browser. Real shared accounts, email OTP, listings, and chats need a separately hosted backend and database; local setup does not turn those features on for the public site.
+
+**Before launching to real students:** Set `SEED_SAMPLE_DATA=false` in `backend/.env` and delete `backend/hostel_exchange.db` so only real student accounts and listings appear. Host behind HTTPS and set `COOKIE_SECURE=true` in `backend/.env`.
 
 ---
 
