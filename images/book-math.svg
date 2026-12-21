@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f4fa"/>
+      <stop offset="100%" stop-color="#dde3f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="246" rx="88" ry="12" fill="#1b2c4e" opacity="0.14"/>
+  <rect x="128" y="42" width="150" height="196" rx="10" fill="#274775"/>
+  <rect x="120" y="42" width="22" height="196" rx="6" fill="#1c3559"/>
+  <rect x="148" y="230" width="122" height="14" rx="3" fill="#f7f4eb"/>
+  <rect x="158" y="70" width="98" height="62" rx="8" fill="#eef2fa"/>
+  <text x="207" y="99" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#274775">MATH II</text>
+  <text x="207" y="117" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" fill="#466899">ENGINEERING</text>
+  <text x="207" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#e6b655">&#x222B; dx</text>
+  <line x1="164" y1="204" x2="250" y2="204" stroke="#89a5cc" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#3a4e6e" letter-spacing="1.2">ENGINEERING MATH BOOK</text>
+</svg>
+
