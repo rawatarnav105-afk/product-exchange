@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f4ef"/>
+      <stop offset="100%" stop-color="#e0e5d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="248" rx="95" ry="12" fill="#2c3322" opacity="0.1"/>
+  <path d="M150 76 L112 96 L82 184 L118 194 L138 134 L138 232 L262 232 L262 134 L282 194 L318 184 L288 96 L250 76 Q230 96 200 96 Q170 96 150 76 Z" fill="#4f664b"/>
+  <path d="M152 76 Q170 40 200 40 Q230 40 248 76 Q228 96 200 96 Q172 96 152 76 Z" fill="#3f533c"/>
+  <path d="M168 74 Q200 92 232 74 Q224 52 200 52 Q176 52 168 74 Z" fill="#2e3d2b"/>
+  <line x1="186" y1="96" x2="186" y2="146" stroke="#f0f2ec" stroke-width="3" stroke-linecap="round"/>
+  <line x1="214" y1="96" x2="214" y2="146" stroke="#f0f2ec" stroke-width="3" stroke-linecap="round"/>
+  <path d="M158 176 L242 176 L248 214 L152 214 Z" fill="#445940"/>
+  <rect x="138" y="222" width="124" height="12" rx="4" fill="#3b4d38"/>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#4b5748" letter-spacing="1.2">OLIVE COTTON HOODIE</text>
+</svg>
+
