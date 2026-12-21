@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f5f3"/>
+      <stop offset="100%" stop-color="#e8e6e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="228" rx="125" ry="14" fill="#1e2226" opacity="0.1"/>
+  <path d="M90 198 L94 126 Q104 118 128 134 Q158 154 188 122 L212 138 Q250 166 296 168 Q322 172 320 198 Z" fill="#ffffff" stroke="#d5d2ca" stroke-width="2"/>
+  <path d="M88 196 L322 196 Q326 214 312 220 L98 220 Q82 216 88 196 Z" fill="#e6dfd3"/>
+  <path d="M92 208 L318 208" stroke="#145c54" stroke-width="4"/>
+  <line x1="176" y1="138" x2="206" y2="152" stroke="#145c54" stroke-width="4" stroke-linecap="round"/>
+  <line x1="196" y1="148" x2="224" y2="162" stroke="#145c54" stroke-width="4" stroke-linecap="round"/>
+  <line x1="216" y1="158" x2="242" y2="170" stroke="#145c54" stroke-width="4" stroke-linecap="round"/>
+  <path d="M110 158 Q154 176 202 184" fill="none" stroke="#145c54" stroke-width="5" stroke-linecap="round" opacity="0.2"/>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#595d61" letter-spacing="1.2">CANVAS SNEAKERS</text>
+</svg>
+
