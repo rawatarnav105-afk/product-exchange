@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf3ea"/>
+      <stop offset="100%" stop-color="#f5dfc9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="242" rx="115" ry="13" fill="#6d2d14" opacity="0.1"/>
+  <!-- Back cup -->
+  <path d="M114 96 L186 96 L176 226 L124 226 Z" fill="#fffaf4"/>
+  <path d="M116 122 L184 122 L179 188 L121 188 Z" fill="#d94e34"/>
+  <ellipse cx="150" cy="96" rx="36" ry="8" fill="#f0c869"/>
+  <!-- Front cup -->
+  <path d="M204 106 L284 106 L272 234 L216 234 Z" fill="#fffaf4"/>
+  <path d="M207 132 L281 132 L276 196 L212 196 Z" fill="#e59a2d"/>
+  <ellipse cx="244" cy="106" rx="40" ry="9" fill="#d94e34"/>
+  <rect x="224" y="150" width="40" height="24" rx="6" fill="#fffaf4"/>
+  <path d="M232 162 Q244 154 256 162" fill="none" stroke="#d94e34" stroke-width="3" stroke-linecap="round"/>
+  <path d="M134 148 Q150 140 166 148" fill="none" stroke="#fff4d6" stroke-width="3" stroke-linecap="round"/>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#7c4b2c" letter-spacing="1.2">INSTANT CUP NOODLES</text>
+</svg>
+
