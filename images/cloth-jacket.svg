@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4f8"/>
+      <stop offset="100%" stop-color="#dce5ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="246" rx="95" ry="12" fill="#203952" opacity="0.1"/>
+  <path d="M152 64 L112 88 L88 188 L122 196 L140 126 L140 230 L260 230 L260 126 L278 196 L312 188 L288 88 L248 64 Z" fill="#5e87ad"/>
+  <path d="M152 64 L200 84 L172 104 L142 78 Z" fill="#466c90"/>
+  <path d="M248 64 L200 84 L228 104 L258 78 Z" fill="#466c90"/>
+  <line x1="200" y1="84" x2="200" y2="230" stroke="#365778" stroke-width="3"/>
+  <rect x="156" y="116" width="32" height="28" rx="4" fill="#4d759b"/>
+  <rect x="212" y="116" width="32" height="28" rx="4" fill="#4d759b"/>
+  <g fill="#d9a452">
+    <circle cx="200" cy="108" r="3"/>
+    <circle cx="200" cy="136" r="3"/>
+    <circle cx="200" cy="164" r="3"/>
+    <circle cx="200" cy="192" r="3"/>
+    <circle cx="172" cy="126" r="2.5"/>
+    <circle cx="228" cy="126" r="2.5"/>
+  </g>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#465c70" letter-spacing="1.2">LIGHT DENIM JACKET</text>
+</svg>
+
