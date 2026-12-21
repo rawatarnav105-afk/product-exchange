@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5f2"/>
+      <stop offset="100%" stop-color="#e8e5df"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cfd6db"/>
+      <stop offset="35%" stop-color="#f7f9fa"/>
+      <stop offset="70%" stop-color="#bcc5cc"/>
+      <stop offset="100%" stop-color="#9aa5ad"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="244" rx="95" ry="14" fill="#1b2429" opacity="0.09"/>
+  <path d="M254 110 C295 110 296 198 256 202" fill="none" stroke="#252f36" stroke-width="16" stroke-linecap="round"/>
+  <path d="M138 112 L106 102 Q100 100 106 116 L132 142 Z" fill="url(#steel)"/>
+  <path d="M138 104 L250 104 L264 222 Q264 236 248 236 L140 236 Q124 236 124 222 Z" fill="url(#steel)"/>
+  <rect x="120" y="232" width="148" height="14" rx="6" fill="#252f36"/>
+  <ellipse cx="194" cy="104" rx="56" ry="12" fill="#252f36"/>
+  <ellipse cx="194" cy="96" rx="18" ry="6" fill="#3e4d57"/>
+  <rect x="160" y="138" width="10" height="62" rx="5" fill="#d9e7eb" opacity="0.7"/>
+  <circle cx="242" cy="239" r="3.5" fill="#e65c4f"/>
+  <path d="M174 72 Q168 58 176 46" fill="none" stroke="#9aa5ad" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M196 68 Q190 52 198 40" fill="none" stroke="#9aa5ad" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#5c6163" letter-spacing="1.2">ELECTRIC KETTLE 1.5L</text>
+</svg>
+
