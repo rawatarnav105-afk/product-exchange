@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef5f4"/>
+      <stop offset="100%" stop-color="#d7e7e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="246" rx="88" ry="12" fill="#0f3d37" opacity="0.14"/>
+  <rect x="128" y="42" width="150" height="196" rx="10" fill="#145c54"/>
+  <rect x="120" y="42" width="22" height="196" rx="6" fill="#0d423c"/>
+  <rect x="148" y="230" width="122" height="14" rx="3" fill="#f7f4eb"/>
+  <rect x="158" y="72" width="98" height="72" rx="8" fill="#e8f3f1"/>
+  <text x="207" y="102" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#145c54">DSA</text>
+  <text x="207" y="122" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9.5" fill="#2c6f67">ALGORITHMS</text>
+  <g stroke="#fff" stroke-width="2" opacity="0.7">
+    <circle cx="207" cy="172" r="7" fill="#46c2a8"/>
+    <circle cx="182" cy="202" r="6" fill="#f0c869"/>
+    <circle cx="232" cy="202" r="6" fill="#f0c869"/>
+    <line x1="202" y1="178" x2="186" y2="196"/>
+    <line x1="212" y1="178" x2="228" y2="196"/>
+  </g>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#325954" letter-spacing="1.2">DATA STRUCTURES BOOK</text>
+</svg>
+
