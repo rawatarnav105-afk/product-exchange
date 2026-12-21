@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9f5ec"/>
+      <stop offset="100%" stop-color="#ece1cb"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="246" rx="88" ry="12" fill="#4d3d1b" opacity="0.13"/>
+  <rect x="128" y="42" width="150" height="196" rx="10" fill="#c9842e"/>
+  <rect x="120" y="42" width="22" height="196" rx="6" fill="#9e641d"/>
+  <rect x="148" y="230" width="122" height="14" rx="3" fill="#fcfaf5"/>
+  <rect x="158" y="72" width="98" height="66" rx="8" fill="#fffaf0"/>
+  <text x="207" y="102" text-anchor="middle" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#9e641d">Python</text>
+  <text x="207" y="121" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" fill="#b57a33">ESSENTIALS</text>
+  <text x="207" y="182" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#fff8e8">print("hi!")</text>
+  <rect x="172" y="198" width="70" height="8" rx="4" fill="#fff" opacity="0.35"/>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#6b5636" letter-spacing="1.2">PYTHON STUDY GUIDE</text>
+</svg>
+
