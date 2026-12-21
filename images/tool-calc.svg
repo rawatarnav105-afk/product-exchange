@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f6f8"/>
+      <stop offset="100%" stop-color="#e3e8ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="248" rx="78" ry="12" fill="#1f2a37" opacity="0.1"/>
+  <rect x="132" y="34" width="136" height="212" rx="18" fill="#232c36"/>
+  <rect x="140" y="42" width="120" height="196" rx="13" fill="#2f3b48"/>
+  <rect x="152" y="56" width="96" height="44" rx="6" fill="#d8e7de"/>
+  <rect x="152" y="56" width="96" height="44" rx="6" fill="none" stroke="#1e2730" stroke-width="2"/>
+  <text x="239" y="75" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#31524a">sin(pi/4)</text>
+  <text x="239" y="92" text-anchor="end" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#16302a">0.7071</text>
+  <g fill="#455464">
+    <rect x="154" y="114" width="20" height="14" rx="4"/>
+    <rect x="179" y="114" width="20" height="14" rx="4"/>
+    <rect x="204" y="114" width="20" height="14" rx="4"/>
+    <rect x="229" y="114" width="19" height="14" rx="4" fill="#d97736"/>
+  </g>
+  <g fill="#d9e2ea">
+    <rect x="154" y="138" width="20" height="16" rx="4"/>
+    <rect x="179" y="138" width="20" height="16" rx="4"/>
+    <rect x="204" y="138" width="20" height="16" rx="4"/>
+    <rect x="229" y="138" width="19" height="16" rx="4" fill="#e69e4a"/>
+    <rect x="154" y="160" width="20" height="16" rx="4"/>
+    <rect x="179" y="160" width="20" height="16" rx="4"/>
+    <rect x="204" y="160" width="20" height="16" rx="4"/>
+    <rect x="229" y="160" width="19" height="16" rx="4" fill="#5e7285"/>
+    <rect x="154" y="182" width="20" height="16" rx="4"/>
+    <rect x="179" y="182" width="20" height="16" rx="4"/>
+    <rect x="204" y="182" width="20" height="16" rx="4"/>
+    <rect x="229" y="182" width="19" height="16" rx="4" fill="#5e7285"/>
+    <rect x="154" y="204" width="45" height="16" rx="4"/>
+    <rect x="204" y="204" width="20" height="16" rx="4"/>
+    <rect x="229" y="204" width="19" height="16" rx="4" fill="#145c54"/>
+  </g>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#4f5f6d" letter-spacing="1.2">SCIENTIFIC CALCULATOR</text>
+</svg>
+
