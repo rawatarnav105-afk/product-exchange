@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f5f6"/>
+      <stop offset="100%" stop-color="#e3eaec"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#fff4c4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="246" rx="115" ry="16" fill="#0f292e" opacity="0.08"/>
+  <polygon points="145,112 255,112 315,244 85,244" fill="url(#glow)"/>
+  <rect x="135" y="232" width="130" height="16" rx="8" fill="#1e3c42"/>
+  <rect x="165" y="224" width="70" height="10" rx="5" fill="#2e545c"/>
+  <path d="M200 226 L200 148 Q200 118 168 106" fill="none" stroke="#1e3c42" stroke-width="10" stroke-linecap="round"/>
+  <path d="M138 112 Q160 66 218 68 L236 108 Q185 118 138 112 Z" fill="#145c54"/>
+  <rect x="148" y="108" width="84" height="6" rx="3" fill="#fff8d6"/>
+  <circle cx="200" cy="239" r="3" fill="#46c2a8"/>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#526468" letter-spacing="1.2">LED DESK LAMP</text>
+</svg>
+
