@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5efe9"/>
+      <stop offset="100%" stop-color="#e5d7cb"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4e3020"/>
+      <stop offset="40%" stop-color="#754c33"/>
+      <stop offset="100%" stop-color="#3b2316"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="244" rx="76" ry="12" fill="#2e1b10" opacity="0.14"/>
+  <rect x="140" y="96" width="120" height="142" rx="22" fill="url(#jar)"/>
+  <rect x="150" y="54" width="100" height="36" rx="8" fill="#1e1714"/>
+  <rect x="146" y="84" width="108" height="16" rx="6" fill="#d9a452"/>
+  <rect x="148" y="128" width="104" height="72" rx="8" fill="#fcf7ef"/>
+  <circle cx="200" cy="156" r="14" fill="#5e3a24"/>
+  <path d="M200 142 Q208 156 200 170" fill="none" stroke="#fcf7ef" stroke-width="2.5"/>
+  <rect x="168" y="178" width="64" height="8" rx="4" fill="#5e3a24"/>
+  <text x="200" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#5e4637" letter-spacing="1.2">INSTANT COFFEE JAR</text>
+</svg>
+
